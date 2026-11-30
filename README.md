@@ -7,8 +7,6 @@ $\color{#789052}{\textsf{𓆩　✦　୨୧　✦　𓆪}}$
 
 <br>
 
-$\color{#B2AD62}{\Large{\textsf{⊹ ࣪ ˖ 𝓀𝑜𝒹𝒶 ˖ ࣪ ⊹}}}$
-
 $\color{#50735A}{\textsf{₊˚⊹ ───── ⋆｡°✩°｡⋆ ───── ⊹˚₊}}$
 
 <!-- ART CREDIT -->
@@ -25,7 +23,7 @@ $\color{#245B61}{\small{\textsf{all art here will be replaced with my own art wh
 
 <!-- MINECRAFT BLINKIE -->
 
-<img src="d63.gif" width="220">
+<img src="d63.gif" width="170">
 
 <br>
 
@@ -59,7 +57,7 @@ $\color{#245B61}{\textsf{╰┈➤　𓆩♡𓆪　─────────�
 
 <!-- PARROTX2 GIF -->
 
-<img src="picmix.com_2659363.png" width="140" style="border-radius:14px;">
+<img src="picmix.com_2659363.png" width="190" style="border-radius:14px;">
 
 <br>
 

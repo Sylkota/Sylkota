@@ -11,13 +11,13 @@ $\color{#50735A}{\textsf{₊˚⊹ ───── ⋆｡°✩°｡⋆ ───�
 
 <!-- ART CREDIT -->
 
-$\color{#245B61}{\small{\textsf{all art here will be replaced with my own art when its made.}}}$
+
 
 <br>
 
 <!-- MAIN IMAGE -->
 
-<img src="image_2026-08-31_034340535.png" width="330" style="border-radius:18px;">
+<img src="c9a7ea8c9a30007b9b5fc9de1172aff6.gif" width="720" style="border-radius:18px;">
 
 <br>
 <br>

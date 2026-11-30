@@ -83,7 +83,7 @@ $\color{#C53429}{\textsf{┈┈┈　୨୧　┈┈┈}}$
 
 <!-- BOTTOM IMAGE - ORIGINAL SIZE -->
 
-<img src="image_2026-08-31_033523056.png" width="260" style="border-radius:18px;">
+<img src="image_2026-11-29_213749085.png" width="260" style="border-radius:18px;">
 
 <br>
 

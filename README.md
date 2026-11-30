@@ -19,7 +19,7 @@ $\color{#C53100}{\textsf{　𓆩♡𓆪　}}$
 
 <br>
 
-<img src="pony-town-Hua Cheng - W2I - S-ATA !!-dance move 1-blinking-padded-toy341-16x.gif" width="130" style="border-radius:18px;">
+<img src="pony-town-Hua Cheng - Asleep, C_H _ W2I--applause-blinking-padded-toy341-16x.gif" width="125" style="border-radius:18px;">
 
 <br>
 <br>

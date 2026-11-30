@@ -17,8 +17,9 @@ $\color{#245B61}{\small{\textsf{all art here will be replaced with my own art wh
 
 <!-- MAIN IMAGE -->
 
-<img src="image_2026-08-31_033523056.png" width="500" style="border-radius:18px;">
+<img src="image_2026-08-31_034340535.png" width="330" style="border-radius:18px;">
 
+<br>
 <br>
 
 <!-- MINECRAFT BLINKIE -->
@@ -80,7 +81,7 @@ $\color{#7C3030}{\textsf{┈┈┈　୨୧　┈┈┈}}$
 
 <!-- BOTTOM IMAGE - ORIGINAL SIZE -->
 
-<img src="image_2026-08-31_034340535.png" width="260" style="border-radius:18px;">
+<img src="image_2026-08-31_033523056.png" width="260" style="border-radius:18px;">
 
 <br>
 

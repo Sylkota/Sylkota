@@ -1,12 +1,12 @@
 
 <div align="center">
   
-$\color{#A52125}{\textsf{　𓆩♡𓆪　────────────　𓆩♡𓆪　}}$
-
+$\color{#C53100}{\textsf{　𓆩♡𓆪　}}$
+<br>
 <img src="pony-town-Hua Cheng - W2I - S-ATA !!-applause-blinking-padded-toy341-1x.gif" width="160" style="border-radius:18px;">
+
 <img src="to-me-the-one-shining-in-glory-is-you-the-one-falling-down-in-dust-is-also-you-w-glitter.gif" width="720" style="border-radius:18px;">
 
-<br>
 <br>
 
 <img src="output-onlinegiftools.gif" width="720" style="border-radius:18px;">

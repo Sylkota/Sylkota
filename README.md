@@ -4,7 +4,6 @@
 <!-- TOP DECORATION -->
 
 $\color{#C53429}{\textsf{𓆩　✦　୨୧　✦　𓆪}}$
-
 <br>
 <img src="pony-town-Hua Cheng - W2I - S-ATA !!-applause-blinking-padded-toy341-1x.gif" width=160 style="border-radius:18px;">
 <img src="to-me-the-one-shining-in-glory-is-you-the-one-falling-down-in-dust-is-also-you-w-glitter.gif" width="720" style="border-radius:18px;">

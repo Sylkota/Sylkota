@@ -7,7 +7,7 @@ $\color{#C53429}{\textsf{𓆩　✦　୨୧　✦　𓆪}}$
 
 <br>
 
-<img src="c9a7ea8c9a30007b9b5fc9de1172aff6.gif" width="720" style="border-radius:18px;">
+<img src="to-me-the-one-shining-in-glory-is-you-the-one-falling-down-in-dust-is-also-you-w-glitter.gif" width="720" style="border-radius:18px;">
 
 <br>
 

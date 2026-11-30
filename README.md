@@ -3,11 +3,11 @@
 
 <!-- TOP DECORATION -->
 
-$\color{#789052}{\textsf{𓆩　✦　୨୧　✦　𓆪}}$
+$\color{#C53429}{\textsf{𓆩　✦　୨୧　✦　𓆪}}$
 
 <br>
 
-$\color{#50735A}{\textsf{₊˚⊹ ───── ⋆｡°✩°｡⋆ ───── ⊹˚₊}}$
+$\color{#A52125}{\textsf{₊˚⊹ ───── ⋆｡°✩°｡⋆ ───── ⊹˚₊}}$
 
 <!-- ART CREDIT -->
 
@@ -30,21 +30,23 @@ $\color{#50735A}{\textsf{₊˚⊹ ───── ⋆｡°✩°｡⋆ ───�
 
 <!-- SMALL PERSONAL INFO -->
 
-$\color{#B2AD62}{\textsf{\textbf{Dakoda / Koda or Parrot}}}$<br>
-$\color{#789052}{\textsf{INFP}}$<br>
-$\color{#245B61}{\textsf{I'm 19 years old, 16+}}$
+$\color{#EAE3CA}{\textsf{\textbf{Dakoda / Koda or Parrot}}}$<br>
+$\color{#9B1C00}{\textsf{INFP}}$<br>
+$\color{#C53100}{\textsf{I'm 19 . so 16+}}$
 
 
 <br>
 
-$\color{#50735A}{\textsf{C+H always unless displayed otherwise,}}$<br>
-$\color{#789052}{\textsf{please check out my BYI and DNI information before interacting!}}$
+$\color{#9B1C00}{\textsf{C+H always unless displayed otherwise,}}$<br>
+$\color{#EAE3CA}{\textsf{please check out my BYI and DNI information before interacting!}}$
 
 <br>
 
-$\color{#7C3030}{\textsf{　𓆩♡𓆪　────────────　𓆩♡𓆪　}}$
+$\color{#A52125}{\textsf{　𓆩♡𓆪　────────────　𓆩♡𓆪　}}$
 
 <br>
+
+$\color{#C53429}{\textsf{𓆩　✦　୨୧　✦　𓆪}}$
 
 <!-- SMALL STAMPS / BLINKIES -->
 
@@ -62,7 +64,7 @@ $\color{#7C3030}{\textsf{　𓆩♡𓆪　────────────�
 
 <br>
 
-$\color{#A52A2A}{\textsf{꒰ა　୨୧　links　୨୧　໒꒱}}$
+$\color{#EAE3CA}{\textsf{꒰ა　୨୧　links　୨୧　໒꒱}}$
 
 <br>
 
@@ -71,7 +73,7 @@ $\color{#A52A2A}{\textsf{꒰ა　୨୧　links　୨୧　໒꒱}}$
 
 <br>
 
-$\color{#7C3030}{\textsf{┈┈┈　୨୧　┈┈┈}}$
+$\color{#C53429}{\textsf{┈┈┈　୨୧　┈┈┈}}$
 
 <br>
 
@@ -85,10 +87,10 @@ $\color{#7C3030}{\textsf{┈┈┈　୨୧　┈┈┈}}$
 
 <br>
 
-$\color{#50735A}{\textsf{⋆｡°✩°｡⋆　𓆩♡𓆪　⋆｡°✩°｡⋆}}$
+$\color{#C53100}{\textsf{⋆｡°✩°｡⋆　𓆩♡𓆪　⋆｡°✩°｡⋆}}$
 
 <br>
 
-$\color{#B2AD62}{\textsf{thank you ♡}}$
+$\color{#A52125}{\textsf{thank you ♡}}$
 
 </div>

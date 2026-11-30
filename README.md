@@ -11,7 +11,7 @@ $\color{#50735A}{\textsf{₊˚⊹ ───── ⋆｡°✩°｡⋆ ───�
 
 <!-- ART CREDIT -->
 
-$\color{#245B61}{\small{\textsf{all art here will be replaced with my own art when its made :) )}}}$
+$\color{#245B61}{\small{\textsf{all art here will be replaced with my own art when its made.}}}$
 
 <br>
 
@@ -41,7 +41,7 @@ $\color{#789052}{\textsf{please check out my BYI and DNI information before inte
 
 <br>
 
-$\color{#245B61}{\textsf{╰┈➤　𓆩♡𓆪　────────────　𓆩♡𓆪　╰┈➤}}$
+$\color{#7C3030}{\textsf{　𓆩♡𓆪　────────────　𓆩♡𓆪　}}$
 
 <br>
 
@@ -61,7 +61,7 @@ $\color{#245B61}{\textsf{╰┈➤　𓆩♡𓆪　─────────�
 
 <br>
 
-$\color{#789052}{\textsf{꒰ა　୨୧　links　୨୧　໒꒱}}$
+$\color{#A52A2A}{\textsf{꒰ა　୨୧　links　୨୧　໒꒱}}$
 
 <br>
 
@@ -70,7 +70,7 @@ $\color{#789052}{\textsf{꒰ა　୨୧　links　୨୧　໒꒱}}$
 
 <br>
 
-$\color{#245B61}{\textsf{┈┈┈　୨୧　┈┈┈}}$
+$\color{#7C3030}{\textsf{┈┈┈　୨୧　┈┈┈}}$
 
 <br>
 

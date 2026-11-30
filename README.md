@@ -5,12 +5,12 @@
 <img src="to-me-the-one-shining-in-glory-is-you-the-one-falling-down-in-dust-is-also-you-w-glitter.gif" width="720" style="border-radius:18px;">
 
 <br>
+
 <img src="output-onlinegiftools.gif" width="720" style="border-radius:18px;">
 
 <br>
 
 
-<!-- MINECRAFT BLINKIE -->
 
 <img src="tumblr_8bdc282de93bf4b65e4d9606c43f608c_5c852b80_400.webp" width="170">
 

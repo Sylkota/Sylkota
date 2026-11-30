@@ -32,7 +32,7 @@ $\color{#245B61}{\small{\textsf{all art here will be replaced with my own art wh
 
 $\color{#B2AD62}{\textsf{\textbf{Dakoda / Koda or Parrot}}}$<br>
 $\color{#789052}{\textsf{INFP}}$<br>
-$\color{#D2CE8A}{\textsf{19, 16+}}$
+$\color{#245B61}{\textsf{I'm 19 years old, 16+}}$
 
 
 <br>

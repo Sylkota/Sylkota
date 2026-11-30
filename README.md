@@ -1,10 +1,12 @@
 
-<img src="pony-town-Hua Cheng - W2I - S-ATA !!-applause-blinking-padded-toy341-1x.gif" width=160 style="border-radius:18px;">
+<div align="center">
+
+<img src="pony-town-Hua Cheng - W2I - S-ATA !!-applause-blinking-padded-toy341-1x.gif" width="160" style="border-radius:18px;">
 <img src="to-me-the-one-shining-in-glory-is-you-the-one-falling-down-in-dust-is-also-you-w-glitter.gif" width="720" style="border-radius:18px;">
 
 $\color{#A52125}{\textsf{₊˚⊹ ───── ⋆｡°✩°｡⋆ ───── ⊹˚₊}}$
 
-<!-- ART CREDIT --
+<!-- ART CREDIT -->
 
 <!-- MAIN IMAGE -->
 
@@ -24,7 +26,6 @@ $\color{#A52125}{\textsf{₊˚⊹ ───── ⋆｡°✩°｡⋆ ───�
 $\color{#EAE3CA}{\textsf{\textbf{Dakoda / Koda or Parrot}}}$<br>
 $\color{#9B1C00}{\textsf{INFP}}$<br>
 $\color{#C53100}{\textsf{I'm 19 . so 16+}}$
-
 
 <br>
 

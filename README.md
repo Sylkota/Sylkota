@@ -13,7 +13,7 @@ $\color{#50735A}{\textsf{₊˚⊹ ───── ⋆｡°✩°｡⋆ ───�
 
 <!-- ART CREDIT -->
 
-$\color{#245B61}{\small{\textsf{all art here by ; Twow09 (will be replacing this with my own art when its made :) )}}}$
+$\color{#245B61}{\small{\textsf{all art here will be replaced with my own art when its made :) )}}}$
 
 <br>
 
@@ -33,8 +33,8 @@ $\color{#245B61}{\small{\textsf{all art here by ; Twow09 (will be replacing this
 
 $\color{#B2AD62}{\textsf{\textbf{Dakoda or Koda}}}$<br>
 $\color{#789052}{\textsf{INFP}}$<br>
-$\color{#D2CE8A}{\textsf{19, 16+ to bmf.}}$
-$\color{#B2AD62}{\textsf{\textbf{Otherwise, any int!}}}$<br>
+$\color{#D2CE8A}{\textsf{19, 16+}}$
+
 
 <br>
 
@@ -49,17 +49,17 @@ $\color{#245B61}{\textsf{╰┈➤　𓆩♡𓆪　─────────�
 
 <!-- SMALL STAMPS / BLINKIES -->
 
-<img src="unnamed.gif" width="100">
+<img src="tumblr_8bdc282de93bf4b65e4d9606c43f608c_5c852b80_400.webp" width="100">
 &nbsp;
-<img src="unnamed (1).gif" width="100">
+<img src="dhqf8q0-62b95e95-5696-401c-9c90-fe776559fc95.gif" width="100">
 &nbsp;
-<img src="truth.gif" width="100">
+<img src="de4mjgy-970572ec-21eb-47fb-8248-609cc8611e02.gif" width="100">
 
 <br>
 
 <!-- PARROTX2 GIF -->
 
-<img src="parrotx2.gif" width="140" style="border-radius:14px;">
+<img src="picmix.com_2659363.png" width="140" style="border-radius:14px;">
 
 <br>
 

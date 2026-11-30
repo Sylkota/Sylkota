@@ -4,21 +4,24 @@
 <img src="pony-town-Hua Cheng - W2I - S-ATA !!-applause-blinking-padded-toy341-1x.gif" width="160" style="border-radius:18px;">
 <img src="to-me-the-one-shining-in-glory-is-you-the-one-falling-down-in-dust-is-also-you-w-glitter.gif" width="720" style="border-radius:18px;">
 
+<br>
+
 $\color{#A52125}{\textsf{₊˚⊹ ───── ⋆｡°✩°｡⋆ ───── ⊹˚₊}}$
 
-<!-- ART CREDIT -->
+<br>
 
 <!-- MAIN IMAGE -->
 
 <img src="output-onlinegiftools.gif" width="720" style="border-radius:18px;">
 
 <br>
-<br>
+
 
 <!-- MINECRAFT BLINKIE -->
 
 <img src="tumblr_8bdc282de93bf4b65e4d9606c43f608c_5c852b80_400.webp" width="170">
 
+<br>
 <br>
 
 <!-- SMALL PERSONAL INFO -->
@@ -26,9 +29,7 @@ $\color{#A52125}{\textsf{₊˚⊹ ───── ⋆｡°✩°｡⋆ ───�
 $\color{#EAE3CA}{\textsf{\textbf{Dakoda / Koda or Parrot}}}$<br>
 $\color{#9B1C00}{\textsf{INFP}}$<br>
 $\color{#C53100}{\textsf{I'm 19 . so 16+}}$
-
 <br>
-
 $\color{#9B1C00}{\textsf{C+H always unless displayed otherwise,}}$<br>
 $\color{#EAE3CA}{\textsf{please check out my BYI and DNI information before interacting!}}$
 

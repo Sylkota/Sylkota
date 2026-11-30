@@ -7,6 +7,10 @@ $\color{#C53429}{\textsf{𓆩　✦　୨୧　✦　𓆪}}$
 
 <br>
 
+<img src="c9a7ea8c9a30007b9b5fc9de1172aff6.gif" width="720" style="border-radius:18px;">
+
+<br>
+
 $\color{#A52125}{\textsf{₊˚⊹ ───── ⋆｡°✩°｡⋆ ───── ⊹˚₊}}$
 
 <!-- ART CREDIT -->

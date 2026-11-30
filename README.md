@@ -24,7 +24,7 @@ $\color{#50735A}{\textsf{₊˚⊹ ───── ⋆｡°✩°｡⋆ ───�
 
 <!-- MINECRAFT BLINKIE -->
 
-<img src="d63.gif" width="170">
+<img src="tumblr_8bdc282de93bf4b65e4d9606c43f608c_5c852b80_400.webp" width="170">
 
 <br>
 
@@ -48,7 +48,7 @@ $\color{#7C3030}{\textsf{　𓆩♡𓆪　────────────�
 
 <!-- SMALL STAMPS / BLINKIES -->
 
-<img src="tumblr_8bdc282de93bf4b65e4d9606c43f608c_5c852b80_400.webp" width="100">
+<img src="tumblr_16a8dcef23ace1a4889738b008b038a1_17c83ad2_250.webp" width="100">
 &nbsp;
 <img src="dhqf8q0-62b95e95-5696-401c-9c90-fe776559fc95.gif" width="100">
 &nbsp;
